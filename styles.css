@@ -1,0 +1,58 @@
+.input-section{
+    display: flex;
+    gap: 10px;
+}
+h2{
+    text-align: center;
+    color: tomato;
+}
+
+#taskinput{
+    flex:1;
+    padding: 8px;
+}
+
+.container{
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 500px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #EEBD89, #D13ABD);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    padding: 8px 12px;
+    cursor: pointer;
+}
+ul{
+   list-style: none;
+   padding: 0;
+   margin-top: 15px;
+}
+
+li{
+    background:#eee;
+    padding: 10px;
+    margin-bottom: 8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.completed{
+    text-decoration: line-through;
+    color:gray;
+}
+
+input[type="checkbox"]{
+    transform: scale(1.5);
+    margin-right: 10px;
+}
